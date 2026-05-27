@@ -1,0 +1,395 @@
+/* =======================
+GLOBAL
+======================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f4f7fb;
+}
+
+
+/* =======================
+DASHBOARD LAYOUT
+======================= */
+
+.dashboard-container{
+  display:flex;
+  min-height:100vh;
+}
+
+
+/* =======================
+SIDEBAR
+======================= */
+
+.sidebar{
+
+  width:260px;
+
+  background:linear-gradient(
+    to bottom,
+    #001f4d,
+    #0072ff
+  );
+
+  color:white;
+
+  padding:30px 25px;
+
+  display:flex;
+
+  flex-direction:column;
+
+}
+
+.sidebar h2{
+
+  font-size:42px;
+
+  margin-bottom:60px;
+
+  line-height:55px;
+
+}
+
+.sidebar ul{
+  list-style:none;
+}
+
+.sidebar ul li{
+
+  margin:30px 0;
+
+  font-size:22px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+}
+
+.sidebar ul li:hover{
+  color:#00c6ff;
+}
+
+
+/* =======================
+LOGOUT BUTTON
+======================= */
+
+.logout-btn{
+
+  margin-top:auto;
+
+  padding:14px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:red;
+
+  color:white;
+
+  font-size:18px;
+
+  cursor:pointer;
+
+}
+
+
+/* =======================
+MAIN CONTENT
+======================= */
+
+.main-content{
+
+  flex:1;
+
+  padding:50px;
+
+}
+
+.main-content h1{
+
+  font-size:48px;
+
+  margin-bottom:40px;
+
+  color:#001f4d;
+
+}
+
+
+/* =======================
+CARDS
+======================= */
+
+.cards{
+
+  display:flex;
+
+  gap:40px;
+
+  flex-wrap:wrap;
+
+}
+
+.card{
+
+  width:320px;
+
+  background:white;
+
+  padding:40px;
+
+  border-radius:20px;
+
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+  transition:0.3s;
+
+  cursor:pointer;
+
+}
+
+.card:hover{
+
+  transform:translateY(-10px);
+
+}
+
+.card h3{
+
+  font-size:32px;
+
+  margin-top:20px;
+
+  margin-bottom:10px;
+
+  color:#001f4d;
+
+}
+
+.card p{
+
+  font-size:18px;
+
+  color:gray;
+
+}
+
+
+/* =======================
+FORMS
+======================= */
+
+.form-container{
+
+  background:white;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+  margin-bottom:30px;
+
+}
+
+.form-container input{
+
+  width:100%;
+
+  padding:14px;
+
+  margin:12px 0;
+
+  border-radius:10px;
+
+  border:1px solid #ccc;
+
+  font-size:16px;
+
+}
+
+.form-container button{
+
+  width:100%;
+
+  padding:14px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:linear-gradient(
+    to right,
+    #00c6ff,
+    #0072ff
+  );
+
+  color:white;
+
+  font-size:18px;
+
+  cursor:pointer;
+
+}
+
+
+/* =======================
+LIST ITEMS
+======================= */
+
+.list-item{
+
+  background:white;
+
+  padding:25px;
+
+  margin-top:20px;
+
+  border-radius:15px;
+
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.list-item h3{
+
+  margin-bottom:10px;
+
+  font-size:28px;
+
+}
+
+.list-item p{
+
+  margin:8px 0;
+
+  font-size:18px;
+
+}
+
+.list-item button{
+
+  padding:10px 16px;
+
+  border:none;
+
+  border-radius:8px;
+
+  margin-right:10px;
+
+  margin-top:15px;
+
+  cursor:pointer;
+
+  color:white;
+
+}
+
+.edit-btn{
+  background:orange;
+}
+
+.delete-btn{
+  background:red;
+}
+
+
+/* =======================
+LOGIN PAGE
+======================= */
+
+.login-container{
+
+  height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  background:linear-gradient(
+    to right,
+    #001f4d,
+    #00c6ff
+  );
+
+}
+
+.login-card{
+
+  width:450px;
+
+  background:white;
+
+  padding:40px;
+
+  border-radius:20px;
+
+  box-shadow:0 5px 20px rgba(0,0,0,0.2);
+
+}
+
+.login-card h1{
+
+  text-align:center;
+
+  margin-bottom:30px;
+
+  color:#001f4d;
+
+  font-size:42px;
+
+}
+
+.login-card input{
+
+  width:100%;
+
+  padding:14px;
+
+  margin:14px 0;
+
+  border-radius:10px;
+
+  border:1px solid #ccc;
+
+}
+
+.login-card button{
+
+  width:100%;
+
+  padding:14px;
+
+  margin-top:15px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:linear-gradient(
+    to right,
+    #00c6ff,
+    #0072ff
+  );
+
+  color:white;
+
+  font-size:18px;
+
+  cursor:pointer;
+
+}

@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fc;
+}
+
+.ratings-container {
+  padding: 40px;
+}
+
+.ratings-container h1 {
+  font-size: 50px;
+  margin-bottom: 30px;
+  color: #0d1b3d;
+}
+
+form {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 700px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form input {
+  width: 95%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+form button {
+  width: 100%;
+  padding: 15px;
+  background: #00bfff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #009acd;
+}
+
+.ratings-list {
+  margin-top: 40px;
+}
+
+.rating-card {
+  background: white;
+  padding: 20px;
+  width: 500px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.rating-card h2 {
+  margin: 0;
+  color: #0d1b3d;
+}
+
+.rating-card p {
+  font-size: 18px;
+}
+
+.btn-group {
+  margin-top: 15px;
+}
+
+.edit-btn {
+  background: orange;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-right: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
