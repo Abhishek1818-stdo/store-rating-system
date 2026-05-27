@@ -14,9 +14,6 @@ import {
 } from "react-toastify";
 
 import {
-  FaStar,
-  FaTrash,
-  FaEdit,
   FaPlus,
   FaSignOutAlt,
 } from "react-icons/fa";

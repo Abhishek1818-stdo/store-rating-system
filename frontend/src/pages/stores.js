@@ -14,7 +14,6 @@ import {
 } from "react-toastify";
 
 import {
-  FaStore,
   FaSignOutAlt,
   FaEdit,
   FaTrash,
